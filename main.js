@@ -1,3 +1,3 @@
 function helloFromGitHub() {
-  Logger.log("このコードはGitHubを経由してやってきました！");
+  Logger.log(コードを修正しました！ これが2回目の更新です。");
 }
